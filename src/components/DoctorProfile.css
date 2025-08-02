@@ -1,0 +1,148 @@
+/* Global Styles */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f7fa;
+  color: #333;
+}
+
+/* Container for the profile page */
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Doctor's information section */
+.info-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.doctor-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.doctor-name {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+.doctor-specialization {
+  font-size: 1.2rem;
+  color: #7f8c8d;
+  margin-bottom: 10px;
+}
+
+.status-available {
+  color: #27ae60;
+  font-weight: bold;
+}
+
+.status-unavailable {
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+/* Available slots section */
+.slots-and-book {
+  width: 100%;
+  max-width: 800px;
+  margin-top: 20px;
+}
+
+.section-heading {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #34495e;
+  margin-bottom: 15px;
+}
+
+.slots-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.slots-list li {
+  background-color: #ecf0f1;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 5px;
+  font-size: 1rem;
+  color: #2c3e50;
+}
+
+.no-slots-text {
+  font-size: 1.2rem;
+  color: #95a5a6;
+  text-align: center;
+}
+
+/* Booking button */
+.book-button {
+  width: 100%;
+  max-width: 200px;
+  padding: 12px;
+  background-color: #2980b9;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.book-button:hover {
+  background-color: #3498db;
+}
+
+/* Back button */
+.back-button {
+  padding: 10px 20px;
+  background-color: #bdc3c7;
+  color: #fff;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-bottom: 20px;
+}
+
+.back-button:hover {
+  background-color: #95a5a6;
+}
+
+/* Doctor not found section */
+.doctor-not-found {
+  text-align: center;
+  padding: 50px;
+}
+
+.doc-not-found-text {
+  font-size: 1.5rem;
+  color: #e74c3c;
+  margin-bottom: 20px;
+}
